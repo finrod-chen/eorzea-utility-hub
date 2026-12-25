@@ -1,5 +1,12 @@
 {
-  "generatedAt": "2026-12-24T14:49:57.210Z",
+  "generatedAt": "2026-12-25T14:45:26.707Z",
   "source": "https://www.ffxiv.com.tw/web/news/news_list.aspx?category=1",
-  "events": []
+  "events": [
+    {
+      "eventid": "event-td4ygu",
+      "title": "12/18 星芒祭 PART2 繁星之夜，稍歇片刻",
+      "url": "https://www.ffxiv.com.tw/web/news/news_content.aspx?id=mPjjXAZQwx",
+      "date": "2026-12-18T14:00:00+08:00"
+    }
+  ]
 }
